@@ -67,6 +67,8 @@
 
 #### Cloud Computing
 
+* [AWS Cloud Practitioner Essentials](https://explore.skillbuilder.aws/learn/course/external/view/elearning/16434/aws-cloud-practitioner-essentials-portugues) - Amazon Web Services (Curso)
+  
 * [Guia da Computação em Nuvem: Conceito, Prática & Capacitação](https://archive.org/details/guia-da-computacao-em-nuvem) - Beatriz Oliveira, Mariana Carvalho (PDF, EPUB)
 
 
